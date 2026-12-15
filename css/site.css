@@ -21,6 +21,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 6.5rem;
 }
 
 body {
@@ -4262,4 +4263,21 @@ main :is(p, li) a:not([class]):hover {
   .project-demo-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+}
+
+/* RelancePilot hero: the preview artwork contains its own headline,
+   so it must not sit behind the page title. Solid backdrop instead;
+   the preview itself is shown in the overview section below. */
+.hero-stage-saas {
+  background:
+    radial-gradient(ellipse 60% 80% at 85% 10%, rgba(217, 247, 108, 0.16), transparent 55%),
+    linear-gradient(120deg, #0b2928 0%, #134642 100%);
+}
+
+.hero-stage-saas .hero-stage-media {
+  display: none;
+}
+
+.hero-stage-saas .hero-stage-copy {
+  padding-bottom: clamp(3.5rem, 9vh, 5rem);
 }
