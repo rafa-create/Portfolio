@@ -16,7 +16,6 @@
 !images/**
 
 # Local export scratch
-images/bike-shelter/slides/_raw/
 assets-src/
 docs/dc-media/
 docs/*-extract.txt

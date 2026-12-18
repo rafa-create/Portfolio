@@ -80,7 +80,7 @@ Référence : audit contenu orienté chasseur de têtes. Le site vise la **visib
 
 **Constat audit :** pas de repos mis en avant sur l’accueil.
 
-**Décision :** ⚠️ **Partiellement faux** — Bike Shelter a déjà un lien code (`git-badge` → `Bike-Shelter-GITH` sur `pages/bike-shelter.html`).
+**Décision :** ⚠️ **Partiellement faux** à l'époque — la page Bike Shelter a depuis été supprimée du site (18/12/2026).
 
 **Actions restantes (optionnel) :**
 - SAMI / BeatOnStep : même pattern si repo public pertinent.
@@ -125,7 +125,6 @@ Référence : audit contenu orienté chasseur de têtes. Le site vise la **visib
 
 **Projets — images candidates :**
 - BeatOnStep : `images/beatonstep/site-screenshot-adaptive.png`
-- Smart Bike Shelter : `images/bike-shelter/hero.jpg`
 - Robot SAMI : `images/rover/optitrack-prime-x22.jpg` (fond sombre, `object-fit: contain`)
 - ENSEM Conseil : `images/ensem-conseil/flinboost.jpg`
 
@@ -133,17 +132,16 @@ Référence : audit contenu orienté chasseur de têtes. Le site vise la **visib
 
 ## Explorateur de repos GitHub
 
-**Objectif :** rendre la structure des repos plus visible sur les pages projet code (SAMI, Bike Shelter, etc.).
+**Objectif :** rendre la structure des repos plus visible sur les pages projet code (SAMI, etc.).
 
 **Approche retenue (hybride, pas d’API custom) :**
 
 1. Garder les badges `git-badge` actuels → lien direct GitHub.
 2. Ajouter un lien secondaire **Explorer le code** vers [GitHubTree](https://githubtree.mgks.dev/) par repo, ex. :
    - `https://githubtree.mgks.dev/?repo=rafa-create/SAMI_GITH`
-   - `https://githubtree.mgks.dev/?repo=rafa-create/Bike-Shelter-GITH`
 3. *(Optionnel)* Arbre statique au build via CLI `gh-tree` (`npx gh-tree user/repo -d 3 --style minimal`) collé dans un `<pre>` — cohérent avec le design du site, zero JS runtime.
 
-**Pages candidates :** `pages/rover.html`, `pages/bike-shelter.html` (éventuellement BeatOnStep si repo code distinct).
+**Pages candidates :** `pages/rover.html` (éventuellement BeatOnStep si repo code distinct).
 
 **Non retenu pour l’instant :** explorateur interactif maison via API GitHub (CORS, rate limits, maintenance).
 
@@ -161,4 +159,4 @@ Référence : audit contenu orienté chasseur de têtes. Le site vise la **visib
 | ⏸ | P1 — Metrics Stilog | Reporté (secret) |
 | ❌ | P2 — Dispo / mobilité | Hors scope volontaire |
 | 🎨 | P8, P9 | Carte blanche |
-| ℹ️ | P7 — GitHub | Bike Shelter OK ; reste optionnel |
+| ℹ️ | P7 — GitHub | Reste optionnel |
