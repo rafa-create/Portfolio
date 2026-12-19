@@ -4281,3 +4281,144 @@ main :is(p, li) a:not([class]):hover {
 .hero-stage-saas .hero-stage-copy {
   padding-bottom: clamp(3.5rem, 9vh, 5rem);
 }
+
+/* Bike Shelter — mobile pass (scoped, desktop untouched).
+   One-row header: the breadcrumb already links home, so the duplicate
+   "← Accueil" action is hidden on phones; tighter steps and sections;
+   the phone capture gets more width so the map stays readable. */
+@media (max-width: 719px) {
+  .page-bike .top {
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+    padding: 0.55rem 1rem;
+  }
+
+  .page-bike .wordmark {
+    font-size: 0.98rem;
+    gap: 0.35rem;
+    min-width: 0;
+    white-space: nowrap;
+  }
+
+  .page-bike .btn-ghost.back-home {
+    display: none;
+  }
+
+  .page-bike .top-actions {
+    gap: 0.45rem;
+    margin-left: auto;
+  }
+
+  .page-bike .nav-toggle {
+    width: 2.35rem;
+    height: 2.35rem;
+  }
+
+  .page-bike .lang button {
+    padding: 0.32rem 0.55rem;
+  }
+
+  .page-bike section[id] {
+    scroll-margin-top: 4.25rem;
+  }
+
+  .page-bike .hero-stage {
+    min-height: min(72vh, 36rem);
+  }
+
+  .page-bike .hero-stage-copy {
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+  }
+
+  .page-bike .hero-stage .hero-brand {
+    font-size: 2.15rem;
+    line-height: 1.05;
+  }
+
+  .page-bike .section {
+    padding: 1.9rem 0;
+  }
+
+  .page-bike .section-head {
+    margin-bottom: 1rem;
+  }
+
+  .page-bike .section-head h2 {
+    font-size: 1.7rem;
+  }
+
+  .page-bike .uni-partners {
+    display: grid;
+    grid-template-columns: 1.15fr 1.35fr 0.5fr;
+    align-items: center;
+    gap: 0.9rem;
+  }
+
+  .page-bike .uni-partners img {
+    width: 100%;
+    height: auto;
+    max-height: 2.3rem;
+  }
+
+  .page-bike .project-mark-label {
+    margin-bottom: 1.1rem;
+  }
+
+  .page-bike .pillars {
+    gap: 0.65rem;
+  }
+
+  .page-bike .bike-tasks {
+    gap: 1.5rem;
+  }
+
+  .page-bike .bike-flow-steps {
+    gap: 0;
+  }
+
+  .page-bike .bike-flow-steps li {
+    padding: 0.62rem 0 0.62rem 2.55rem;
+  }
+
+  .page-bike .bike-flow-steps li::before {
+    top: 0.58rem;
+    width: 1.65rem;
+    height: 1.65rem;
+    font-size: 0.85rem;
+  }
+
+  .page-bike .bike-flow-steps span {
+    line-height: 1.38;
+  }
+
+  .page-bike .bike-proc {
+    gap: 1rem;
+  }
+
+  .page-bike .feature-split {
+    gap: 1rem;
+  }
+
+  .page-bike .feature-split-media--phone img {
+    max-width: min(100%, 19.5rem);
+  }
+
+  .page-bike .feature-split-media--phone figcaption {
+    max-width: 19.5rem;
+    margin-inline: auto;
+  }
+
+  .page-bike .slide-show {
+    padding: 0 1.1rem;
+  }
+
+  .page-bike .arch-feature figcaption {
+    padding: 0.6rem 1.1rem 1rem;
+  }
+
+  .page-bike .more-docs {
+    gap: 1.6rem;
+    padding: 0 1.1rem 1rem;
+  }
+}
